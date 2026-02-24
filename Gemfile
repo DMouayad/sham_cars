@@ -87,6 +87,6 @@ gem "kaminari"
 
 
 gem "nice_partials"
-gem 'pagy', '~> 43.2' # Pagination - Omit the patch segment to avoid breaking changes
+gem 'pagy', '~> 43.3' # Pagination - Omit the patch segment to avoid breaking changes
 gem "ransack"        # Search/filtering
 gem "friendly_id"    # Slugs
