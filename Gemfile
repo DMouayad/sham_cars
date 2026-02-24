@@ -82,7 +82,7 @@ gem "rotp"
 gem "rqrcode"
 
 
-gem "lexxy", "~> 0.1.22.beta"
+gem "lexxy", "~> 0.7.5.beta"
 gem "kaminari"
 
 
